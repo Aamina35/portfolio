@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Body */
+body {
+    background: linear-gradient(135deg, #020617, #020617, #0f172a);
+    color: #e5e7eb;
+}
+
+/* Navbar */
+nav {
+    background: linear-gradient(90deg, #0ea5e9, #38bdf8);
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: #020617;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #020617;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav ul li a:hover {
+    color: #14532d;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    color: #38bdf8;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-top: 10px;
+    color: #cbd5f5;
+}
+
+/* Profile Photo */
+.profile-pic {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #22c55e;
+    margin-bottom: 20px;
+}
+
+/* Sections */
+section {
+    padding: 45px 20px;
+    max-width: 950px;
+    margin: auto;
+}
+
+section h2 {
+    margin-bottom: 20px;
+    color: #38bdf8;
+    position: relative;
+}
+
+section h2::after {
+    content: "";
+    width: 60px;
+    height: 4px;
+    background-color: #22c55e;
+    display: block;
+    margin-top: 6px;
+    border-radius: 2px;
+}
+
+/* Skills */
+.skills-box span {
+    display: inline-block;
+    background: linear-gradient(90deg, #22c55e, #16a34a);
+    color: #020617;
+    padding: 8px 18px;
+    margin: 5px;
+}
